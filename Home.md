@@ -1,3 +1,6 @@
-Welcome to the KAVA-Blockchain- wiki!
-skjdbasfs;fiawbfkc
-isudfhfoiabfsd
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSBp80RKUzA2Tp47E4m56dZeuWd_LuFVUUj1i3d31drogEOIUlB)
+
+
+### A Cross-chain Platform for Decentralized Finance
+
