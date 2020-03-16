@@ -1,4 +1,7 @@
 
+
 ### A Cross-chain Platform for Decentralized Finance
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSBp80RKUzA2Tp47E4m56dZeuWd_LuFVUUj1i3d31drogEOIUlB)
+
+
+![](https://happycoin.club/wp-content/uploads/2020/01/kava-defi-1.jpg)
 
